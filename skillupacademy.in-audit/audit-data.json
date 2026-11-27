@@ -1,0 +1,193 @@
+{
+  "summary": {
+    "health_score": 74,
+    "business_type": "Local education / training institute (Mysore), WordPress",
+    "top_findings": [
+      "Organization schema named 'skillupacademy.in' not the brand",
+      "Homepage has Article schema; course page has duplicate FAQPage",
+      "No og:image",
+      "Course title is 64 characters",
+      "Email typo skillupacdemy.in and thin security headers"
+    ],
+    "quick_wins": [
+      "Rename Organization schema",
+      "Shorten course title",
+      "Fix email typo",
+      "Add og:image",
+      "Add image dimensions"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 74,
+      "what_works": [
+        "HTTPS redirect",
+        "Real 404s",
+        "Self canonicals",
+        "Rank Math sitemap with lastmod",
+        "Small DOM"
+      ],
+      "findings": [
+        {
+          "title": "Thin security headers",
+          "severity": "Medium",
+          "description": "No HSTS, X-Content-Type-Options or X-Frame-Options observed; X-Powered-By exposes PHP 8.2.36.",
+          "recommendation": "Add headers and hide version."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 72,
+      "what_works": [
+        "1,600 word course page with FAQ",
+        "Fresh 2026 blog posts"
+      ],
+      "findings": [
+        {
+          "title": "Course page uniqueness unverified",
+          "severity": "Medium",
+          "description": "12 location-style course pages may share templates.",
+          "recommendation": "Compare pages and add unique outcomes, syllabus and instructors."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 75,
+      "what_works": [
+        "Homepage title and description in range",
+        "Clear H1s"
+      ],
+      "findings": [
+        {
+          "title": "Course title too long",
+          "severity": "Medium",
+          "description": "64 characters.",
+          "recommendation": "Cut to 60 or fewer."
+        },
+        {
+          "title": "Generic anchors and empty links",
+          "severity": "Low",
+          "description": "3 'Read More' and 5 links without text.",
+          "recommendation": "Use descriptive text and aria-labels."
+        }
+      ]
+    },
+    {
+      "name": "Schema",
+      "score": 78,
+      "what_works": [
+        "Place with geo and address",
+        "Course and BreadcrumbList",
+        "WebSite"
+      ],
+      "findings": [
+        {
+          "title": "Org name and author generic",
+          "severity": "Medium",
+          "description": "Name is the domain; author 'SkillUp'.",
+          "recommendation": "Use brand name and real author."
+        },
+        {
+          "title": "Article on homepage, duplicate FAQPage",
+          "severity": "Medium",
+          "description": "Wrong or duplicate types.",
+          "recommendation": "Remove and merge."
+        }
+      ]
+    },
+    {
+      "name": "Performance",
+      "score": 60,
+      "what_works": [
+        "Page cache hit",
+        "First image eager"
+      ],
+      "findings": [
+        {
+          "title": "Unmeasured, 35 scripts",
+          "severity": "Low",
+          "description": "Estimate only.",
+          "recommendation": "Run PageSpeed Insights."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 82,
+      "what_works": [
+        "Search bots allowed",
+        "llms.txt present",
+        "FAQ and Course schema"
+      ],
+      "findings": [
+        {
+          "title": "No og:image",
+          "severity": "Low",
+          "description": "Missing.",
+          "recommendation": "Set default image."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 78,
+      "what_works": [
+        "No missing alt on sampled pages"
+      ],
+      "findings": [
+        {
+          "title": "Missing dimensions",
+          "severity": "Medium",
+          "description": "3 homepage and 11 course-page images.",
+          "recommendation": "Add width and height."
+        }
+      ]
+    }
+  ],
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Critical Fixes",
+        "timeframe": "Week 1",
+        "items": [
+          "Fix email typo",
+          "Add security headers"
+        ]
+      },
+      {
+        "name": "Phase 2: High-Impact Improvements",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          "Schema cleanup",
+          "Shorten titles",
+          "og:image",
+          "Image dimensions"
+        ]
+      },
+      {
+        "name": "Phase 3: Content & Authority",
+        "timeframe": "Month 2",
+        "items": [
+          "Differentiate course pages",
+          "Instructor and placement proof"
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring & Iteration",
+        "timeframe": "Ongoing",
+        "items": [
+          "Drift baseline",
+          "PSI and GSC",
+          "Local SEO and GBP review"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/"
+  }
+}
