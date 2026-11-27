@@ -1,0 +1,204 @@
+{
+  "summary": {
+    "health_score": 66,
+    "business_type": "E-commerce (Shopify, OEM appliance parts)",
+    "top_findings": [
+      "Homepage HTML 1.58 MB, 5,336 DOM nodes, 160 scripts",
+      "223 of 384 images missing alt; 298 missing dimensions",
+      "Two competing sitemap systems at ~1.1M URLs",
+      "WebSite JSON-LD uses www host, canonical is apex",
+      "Homepage H1 is '10%'"
+    ],
+    "quick_wins": [
+      "Add alt and dimensions in theme",
+      "Fix homepage H1",
+      "Use apex host in WebSite JSON-LD",
+      "Add og:image",
+      "Fix mixed content and http links"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 72,
+      "what_works": [
+        "HTTPS+HSTS",
+        "www and http redirect correctly",
+        "real 404s",
+        "self canonicals",
+        "AI crawlers allowed"
+      ],
+      "findings": [
+        {
+          "title": "Dual sitemaps",
+          "severity": "High",
+          "description": "robots.txt lists /apps/sitemap1/sitemap_index.xml while native /sitemap.xml has ~7,500 child sitemaps.",
+          "recommendation": "Choose one source and submit it in GSC."
+        },
+        {
+          "title": "Mixed content",
+          "severity": "High",
+          "description": "1 http resource and 2 http links on homepage.",
+          "recommendation": "Switch to https."
+        },
+        {
+          "title": "Short HSTS",
+          "severity": "Low",
+          "description": "max-age 7889238.",
+          "recommendation": "Use 31536000 and consider preload."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 62,
+      "what_works": [
+        "Homepage FAQ and category copy"
+      ],
+      "findings": [
+        {
+          "title": "Boilerplate product copy",
+          "severity": "High",
+          "description": "Sampled product description is generic and likely repeated at catalogue scale.",
+          "recommendation": "Add unique fitment, cross-reference and spec content."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 70,
+      "what_works": [
+        "Title 60 chars",
+        "Meta description 141 chars"
+      ],
+      "findings": [
+        {
+          "title": "H1 is '10%'",
+          "severity": "Medium",
+          "description": "Homepage H1 is a promo number.",
+          "recommendation": "Use a descriptive H1."
+        },
+        {
+          "title": "Broken product H1 markup",
+          "severity": "Medium",
+          "description": "Anchor inside H1 and unrendered ${defaultTitle}.",
+          "recommendation": "Fix theme template."
+        },
+        {
+          "title": "72 links without text",
+          "severity": "Medium",
+          "description": "Empty tel and logo links.",
+          "recommendation": "Add aria-label or text."
+        }
+      ]
+    },
+    {
+      "name": "Schema",
+      "score": 68,
+      "what_works": [
+        "Product, BreadcrumbList, Organization, WebSite present",
+        "Merchant return policy included"
+      ],
+      "findings": [
+        {
+          "title": "Host mismatch in WebSite schema",
+          "severity": "Medium",
+          "description": "www used while canonical is apex.",
+          "recommendation": "Use apex."
+        },
+        {
+          "title": "Missing gtin/mpn, ratings, shippingDetails",
+          "severity": "Medium",
+          "description": "Product schema lacks identifiers.",
+          "recommendation": "Add where real."
+        }
+      ]
+    },
+    {
+      "name": "Performance",
+      "score": 45,
+      "what_works": [
+        "First image not lazy"
+      ],
+      "findings": [
+        {
+          "title": "Heavy page",
+          "severity": "High",
+          "description": "1.58 MB HTML, 160 scripts, LogRocket, legacy jQuery plugins (estimated, not measured).",
+          "recommendation": "Cut markup and scripts, measure with PSI."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 85,
+      "what_works": [
+        "AI bots explicitly allowed",
+        "llms.txt present",
+        "UCP discovery header"
+      ],
+      "findings": [
+        {
+          "title": "No og:image",
+          "severity": "Low",
+          "description": "Missing on homepage and product.",
+          "recommendation": "Add."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 48,
+      "what_works": [],
+      "findings": [
+        {
+          "title": "Missing alt and dimensions",
+          "severity": "High",
+          "description": "223/384 no alt, 298 no dimensions.",
+          "recommendation": "Fix in theme snippets."
+        }
+      ]
+    }
+  ],
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Critical Fixes",
+        "timeframe": "Week 1",
+        "items": [
+          "No critical blockers",
+          "Fix mixed content"
+        ]
+      },
+      {
+        "name": "Phase 2: High-Impact Improvements",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          "Image alt and dimensions",
+          "Reduce page weight",
+          "Consolidate sitemaps"
+        ]
+      },
+      {
+        "name": "Phase 3: Content & Authority",
+        "timeframe": "Month 2",
+        "items": [
+          "Unique product copy",
+          "Schema identifiers and ratings"
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring & Iteration",
+        "timeframe": "Ongoing",
+        "items": [
+          "Drift baseline",
+          "PSI/CrUX and GSC review"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/"
+  }
+}
